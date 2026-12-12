@@ -1,6 +1,6 @@
 cask "bartune" do
-  version "0.13.0"
-  sha256 "c489167d36cb3bd7af09446a4371c5e784e5a1f471d7c2f4598408b6b1c2ff70"
+  version "0.14.0"
+  sha256 "12ace41c187129159bc9d9aea26cae1634233f7f53e393e7e51813efe2e6a316"
 
   url "https://github.com/TrigrD3/bartune/releases/download/v#{version}/BarTune-#{version}.dmg"
   name "BarTune"
